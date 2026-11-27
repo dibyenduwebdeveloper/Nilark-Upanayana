@@ -1553,7 +1553,9 @@
             $("p", li).textContent = items[k][2];
           });
           $("#mapLink").href =
-            "https://maps.app.goo.gl/dAzUX8mkkXjhrdDd6";
+            "https://maps.app.goo.gl/dAzUX8mkkXjhrdDd6" +
+            encodeURIComponent((S.venue + " " + S.address).trim());
+          document.title = "Nilark";
           updRsvp();
           tick();
           setupReveal();
